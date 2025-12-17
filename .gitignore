@@ -1,0 +1,18 @@
+# Node / React
+node_modules/
+dist/
+build/
+
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.vscode/
+
+# Environment files
+.env
+
